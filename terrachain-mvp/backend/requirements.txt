@@ -1,0 +1,9 @@
+fastapi==0.114.2
+uvicorn==0.30.6
+pydantic==2.9.2
+SQLAlchemy==2.0.36
+psycopg[binary]==3.2.1
+python-dotenv==1.0.1
+requests==2.32.3
+web3==6.20.1
+ipfshttpclient==0.8.0a2
